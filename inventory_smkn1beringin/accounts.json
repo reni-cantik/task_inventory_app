@@ -1,0 +1,20 @@
+[
+  {
+    "username": "reni",
+    "password": "020202",
+    "role": "User",
+    "approvalStatus": "Disetujui"
+  },
+  {
+    "username": "aaindra",
+    "password": "123456",
+    "role": "User",
+    "approvalStatus": "Disetujui"
+  },
+  {
+    "username": "user2",
+    "password": "121212",
+    "role": "User",
+    "approvalStatus": "Disetujui"
+  }
+]
